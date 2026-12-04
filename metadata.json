@@ -1,0 +1,6 @@
+{
+  "name": "Functional Plumbing Solutions",
+  "description": "Plumber with functional solutions. Practical residential and light-commercial plumbing installations, repairs, water supply pipework, and project enquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
